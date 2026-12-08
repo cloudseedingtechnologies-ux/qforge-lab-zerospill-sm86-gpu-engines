@@ -1,0 +1,47 @@
+{
+  "QPU": false,
+  "clay_proof": 0,
+  "cu_file": "fon11_warp_dfs_kernel_v5_2_2048.cu",
+  "cu_sha256": "69c8fce4da608167b3beaf3a4961f555340da138db7234936233d26e9e955cf5",
+  "cubin_file": "fon11_warp_dfs_kernel_v5_2_2048.cubin",
+  "cubin_bytes": 1054712,
+  "cubin_sha256": "bce422e5c4909f1c3bcf72f1a68ffe3ff7348f161690e331bf26747d54f44e04",
+  "ptxas_entries": {
+    "fon11_warp_dfs_kernel_v5_2_m3": {
+      "regs": 96,
+      "stack_frame": 0,
+      "spill_stores": 0,
+      "spill_loads": 0,
+      "smem": 32912
+    },
+    "fon11_warp_dfs_kernel_v5_2_fast": {
+      "regs": 80,
+      "stack_frame": 0,
+      "spill_stores": 0,
+      "spill_loads": 0,
+      "smem": 23456
+    },
+    "audit_fonollosa_m3_omega4_sm86_kernel": {
+      "regs": 40,
+      "stack_frame": 0,
+      "spill_stores": 0,
+      "spill_loads": 0,
+      "smem": 0
+    }
+  },
+  "cpu_parity": {
+    "cpu_parity_checks": 10,
+    "status": "PASS"
+  },
+  "fast_4blk_smem_bytes": 93824,
+  "m3_3blk_smem_bytes": 98736,
+  "sass_forbidden_counts": {
+    "LDL": 0,
+    "STL": 0,
+    "IDIV": 0,
+    "UDIV": 0,
+    "IREM": 0,
+    "UREM": 0
+  },
+  "wall_s": 2.669
+}

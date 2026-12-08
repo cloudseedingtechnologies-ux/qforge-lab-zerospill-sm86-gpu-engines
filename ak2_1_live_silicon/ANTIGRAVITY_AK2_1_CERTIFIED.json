@@ -1,0 +1,406 @@
+{
+  "QPU": false,
+  "all_passed": true,
+  "beachhead_all_empty": true,
+  "beachhead_moduli_closed": 5,
+  "beachhead_omegas_covered": [
+    1,
+    2,
+    4
+  ],
+  "beachhead_range": [
+    1016,
+    1020
+  ],
+  "campaign": "Campaign 35 (round35-2026-12-06)",
+  "campaign36_v5_handoff": {
+    "live_silicon_v42_diagnosis": {
+      "c34_v2_reference_bnodes_per_s": 53.1,
+      "c36_target_range": [
+        1021,
+        1300
+      ],
+      "c36_v5_architecture": "High-occupancy 24-warp/SM (v5_fast) & 18-warp/SM (v5_m3) under CARVEOUT=100 + exact unit-branch coset-cap",
+      "projected_v42_hours_1016_1300": "300-500 hours (~12-21 days) on unmodified 2-warp/SM v4.2",
+      "throughput_gap_factor": 6.09,
+      "v42_mean_bnodes_per_s": 8.721,
+      "v42_static_smem_bytes": 44344,
+      "v42_typical_gpu_power_w": 220.0,
+      "v42_warps_per_sm_observed": 2
+    },
+    "v5_driver_py": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/c36_fon11_pinned_ring_driver_v5.py",
+    "v5_driver_py_sha256": "d66471e15bad6a257f5ea834b5149ebdc10a6700d0b40d0b20e1331bff73ecca",
+    "v5_kernel_cu": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/fon11_warp_dfs_kernel_v5_2048.cu",
+    "v5_kernel_cu_sha256": "65a0c445edd1ff7984cdf32516af67b7e79d513ce0e48578be5c4872859ec8e3"
+  },
+  "checkpoint_binding": {
+    "binding_digest": "a825468fb64ac6b54c207573eacb55e02553d4610a495ff63df023ba83af1f84",
+    "input_shas": {
+      "cpu_spot_parity_sha256": "373389f6b63d2d69bd801fc0353caef93bba19d34fd5e7a5d5e7a436ceddd504",
+      "driver_orig_sha256": "219f867711224d2ec646d6d14cebfabf00075e2c7cae95cc914bddfdfef3acf6",
+      "header_cuh_sha256": "cb7a068359e67d7041198f11c11e4b0bfc8a474a8aa5117eefe507c2ad90556b",
+      "jsonl_sha256": "a8e9b5c81f3f34f3d65b43dc9e669fd3cf30483b32c7090c516ca5e75636d489",
+      "kernel_cu_sha256": "7db39090a4bccb69bad189ee5b0a712b14b6ec113c1fe75d6ab2210aa954d9db",
+      "pgen_cpp_sha256": "84ec7b24c63336474321342ef8bd6152fb6023316b8554f8d4f95ec28d64bbee",
+      "pgen_so_sha256": "1acb6f440fc0c0a87adea2e6d3cf7eb914d9695a7e07140cafc001c2ee69a321",
+      "preflight_sha256": "1cbde8dbf5ff18963ac82811a10db023acb80ac58be7cf62f6e8687b0028558d",
+      "sass_audit_sha256": "98d99fef8da097de7993249c64097c826d287b89a591646f457c0ce5c6e5d314",
+      "v5_handoff_driver_sha256": "d66471e15bad6a257f5ea834b5149ebdc10a6700d0b40d0b20e1331bff73ecca",
+      "v5_handoff_kernel_sha256": "65a0c445edd1ff7984cdf32516af67b7e79d513ce0e48578be5c4872859ec8e3"
+    },
+    "solver_tag": "ak2_1_fon11_1016_1020_beachhead_v5_handoff",
+    "verifier_sha": "d68c5ecb49e2c7eb2ddea0387f98cc3afcf7fe5fe7713399be1da4b31c7e96ed"
+  },
+  "checks": {
+    "all_receipt_shas_present": true,
+    "c36_v5_handoff_files_present": true,
+    "contiguous_beachhead_1016_1020_empty": true,
+    "cpu_spot_parity_5_moduli_passed": true,
+    "preflight_4_controls_all_passed": true,
+    "sass_audit_0_spills_0_div_lt48kb": true,
+    "spans_omega_1_2_4": true,
+    "uniform_depth_4_all_moduli": true,
+    "zero_overflow_flags": true
+  },
+  "clay_proof": 0,
+  "cpu_spot_parity_5": {
+    "QPU": false,
+    "all_passed": true,
+    "clay_proof": 0,
+    "moduli_checked": [
+      1016,
+      1017,
+      1018,
+      1019,
+      1020
+    ],
+    "moduli_results": [
+      {
+        "N": 1016,
+        "cap_mq": 0,
+        "cpu_hits_sampled": 0,
+        "cpu_nodes_sampled": 6060854189,
+        "cpu_sampled_prefixes": 32,
+        "cpu_sat_kills_sampled": 0,
+        "cpu_total_prefixes": 74699,
+        "gpu_receipt_exact_match": true,
+        "gpu_receipt_present": true,
+        "m3_M_base": 0,
+        "m3_q": 0,
+        "omega": 2
+      },
+      {
+        "N": 1017,
+        "cap_mq": 0,
+        "cpu_hits_sampled": 0,
+        "cpu_nodes_sampled": 5683460443,
+        "cpu_sampled_prefixes": 32,
+        "cpu_sat_kills_sampled": 0,
+        "cpu_total_prefixes": 61809,
+        "gpu_receipt_exact_match": true,
+        "gpu_receipt_present": true,
+        "m3_M_base": 0,
+        "m3_q": 0,
+        "omega": 2
+      },
+      {
+        "N": 1018,
+        "cap_mq": 0,
+        "cpu_hits_sampled": 0,
+        "cpu_nodes_sampled": 9012887240,
+        "cpu_sampled_prefixes": 32,
+        "cpu_sat_kills_sampled": 0,
+        "cpu_total_prefixes": 74007,
+        "gpu_receipt_exact_match": true,
+        "gpu_receipt_present": true,
+        "m3_M_base": 0,
+        "m3_q": 0,
+        "omega": 2
+      },
+      {
+        "N": 1019,
+        "cap_mq": 0,
+        "cpu_hits_sampled": 0,
+        "cpu_nodes_sampled": 6751296121,
+        "cpu_sampled_prefixes": 32,
+        "cpu_sat_kills_sampled": 0,
+        "cpu_total_prefixes": 42368,
+        "gpu_receipt_exact_match": true,
+        "gpu_receipt_present": true,
+        "m3_M_base": 0,
+        "m3_q": 0,
+        "omega": 1
+      },
+      {
+        "N": 1020,
+        "cap_mq": 2,
+        "cpu_hits_sampled": 0,
+        "cpu_nodes_sampled": 4657570488,
+        "cpu_sampled_prefixes": 32,
+        "cpu_sat_kills_sampled": 3697,
+        "cpu_total_prefixes": 206295,
+        "gpu_receipt_exact_match": true,
+        "gpu_receipt_present": true,
+        "m3_M_base": 30,
+        "m3_q": 17,
+        "omega": 4
+      }
+    ],
+    "uploaded": false,
+    "v42_full_parity_suite_passed": true,
+    "v42_suite_stdout": [
+      "V42_E2E N=59 n=6: hits=0 dp=0/0 nodes=7959 sat_kills=0",
+      "V42_E2E N=60 n=6: hits=1 dp=1/1 nodes=31502 sat_kills=14",
+      "V42_E2E N=123 n=7: hits=0 dp=0/0 nodes=660959 sat_kills=0",
+      "V42_E2E N=124 n=7: hits=1 dp=1/1 nodes=1009612 sat_kills=0",
+      "V42_OMEGA4_SAT_PARITY N=210 n=5 (cap_mq=1): nu_prefs=126 hits_nosat=47024 hits_sat=47024 nodes=(281319 -> 281319) sat_kills=579",
+      "V42_N1260_OMEGA4_CAP3: hits_nosat=8865 hits_sat=8865 (expected 8865) nodes=(107856 -> 107856) sat_kills=0",
+      "V42_N2040_N11_POW2: hits=1 exact_pow2=TRUE",
+      "ALL_V42_SATURATION_AND_PROOF19_PARITY_PASS"
+    ],
+    "wall_s": 282.212
+  },
+  "first_hit": null,
+  "input_shas": {
+    "cpu_spot_parity_sha256": "373389f6b63d2d69bd801fc0353caef93bba19d34fd5e7a5d5e7a436ceddd504",
+    "driver_orig_sha256": "219f867711224d2ec646d6d14cebfabf00075e2c7cae95cc914bddfdfef3acf6",
+    "header_cuh_sha256": "cb7a068359e67d7041198f11c11e4b0bfc8a474a8aa5117eefe507c2ad90556b",
+    "jsonl_sha256": "a8e9b5c81f3f34f3d65b43dc9e669fd3cf30483b32c7090c516ca5e75636d489",
+    "kernel_cu_sha256": "7db39090a4bccb69bad189ee5b0a712b14b6ec113c1fe75d6ab2210aa954d9db",
+    "pgen_cpp_sha256": "84ec7b24c63336474321342ef8bd6152fb6023316b8554f8d4f95ec28d64bbee",
+    "pgen_so_sha256": "1acb6f440fc0c0a87adea2e6d3cf7eb914d9695a7e07140cafc001c2ee69a321",
+    "preflight_sha256": "1cbde8dbf5ff18963ac82811a10db023acb80ac58be7cf62f6e8687b0028558d",
+    "sass_audit_sha256": "98d99fef8da097de7993249c64097c826d287b89a591646f457c0ce5c6e5d314",
+    "v5_handoff_driver_sha256": "d66471e15bad6a257f5ea834b5149ebdc10a6700d0b40d0b20e1331bff73ecca",
+    "v5_handoff_kernel_sha256": "65a0c445edd1ff7984cdf32516af67b7e79d513ce0e48578be5c4872859ec8e3"
+  },
+  "jsonl_path": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round35-2026-12-06/AK2/AK2.1/fon11_per_modulus_1016_1020.jsonl",
+  "jsonl_sha256": "a8e9b5c81f3f34f3d65b43dc9e669fd3cf30483b32c7090c516ca5e75636d489",
+  "mean_gpu_bnodes_per_s": 8.721,
+  "milestone": "AK2.1",
+  "per_modulus_summary": [
+    {
+      "N": 1016,
+      "gpu_nodes": 29624189557381,
+      "hits": 0,
+      "omega": 2,
+      "prefix_cnt": 74699,
+      "receipt_sha256": "74f3008bbf6601a4694f4acd632f5c61871718881ccb997133c8faf9563218a2",
+      "wall_sec": 3221.3813
+    },
+    {
+      "N": 1017,
+      "gpu_nodes": 19800941806048,
+      "hits": 0,
+      "omega": 2,
+      "prefix_cnt": 61809,
+      "receipt_sha256": "f2c6497b8803ab9e87edbb437d0d4d9a702ea51b30134c6f3b6ffc37e9d08201",
+      "wall_sec": 2160.2228
+    },
+    {
+      "N": 1018,
+      "gpu_nodes": 29056185699424,
+      "hits": 0,
+      "omega": 2,
+      "prefix_cnt": 74007,
+      "receipt_sha256": "8e26442f899050a80082127c7975bf9c909abc5e8e64cf17f34294ab3f7c7a86",
+      "wall_sec": 3088.1471
+    },
+    {
+      "N": 1019,
+      "gpu_nodes": 13489258578795,
+      "hits": 0,
+      "omega": 1,
+      "prefix_cnt": 42368,
+      "receipt_sha256": "b3b41d7502386e2b9664aed5c7586f806365228dbb29ef2655de15f4f1448c79",
+      "wall_sec": 1739.6597
+    },
+    {
+      "N": 1020,
+      "gpu_nodes": 62721677970749,
+      "hits": 0,
+      "omega": 4,
+      "prefix_cnt": 206295,
+      "receipt_sha256": "3a8c492d8609fa321e3579d77d267c063cabde410ed0bc37e1d95ebf5079c698",
+      "wall_sec": 7528.7748
+    }
+  ],
+  "preflight_4_controls": {
+    "QPU": false,
+    "all_4_controls_passed": true,
+    "clay_proof": 0,
+    "controls": {
+      "N1015_n10": {
+        "N": 1015,
+        "cap_mq": 1,
+        "chunks": 1,
+        "gpu_nodes": 18934003815967,
+        "hits": 0,
+        "m3_M_base": 35,
+        "m3_q": 29,
+        "n_target": 10,
+        "omega": 3,
+        "ovf_flag": 0,
+        "passed": true,
+        "prefix_cnt": 64155,
+        "target_depth": 4,
+        "wall_sec": 2041.0971,
+        "witnesses": []
+      },
+      "N1016_n10": {
+        "N": 1016,
+        "gpu_nodes": 373170,
+        "hits": 1,
+        "n_target": 10,
+        "omega": 2,
+        "ovf_flag": 0,
+        "passed": true,
+        "root_prefix": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63
+        ],
+        "target_depth": 7,
+        "wall_sec": 0.0064,
+        "witnesses": [
+          [
+            0,
+            1,
+            3,
+            7,
+            15,
+            31,
+            63,
+            127,
+            255,
+            511
+          ]
+        ]
+      },
+      "N2040_n11": {
+        "N": 2040,
+        "gpu_nodes": 934013,
+        "hits": 1,
+        "n_target": 11,
+        "omega": 4,
+        "ovf_flag": 0,
+        "passed": true,
+        "root_prefix": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63,
+          127
+        ],
+        "target_depth": 8,
+        "wall_sec": 0.0092,
+        "witnesses": [
+          [
+            0,
+            1,
+            3,
+            7,
+            15,
+            31,
+            63,
+            127,
+            255,
+            511,
+            1023
+          ]
+        ]
+      },
+      "N504_n9_full_blind": {
+        "N": 504,
+        "cap_mq": 4,
+        "chunks": 1,
+        "gpu_nodes": 94170892066,
+        "hits": 1,
+        "m3_M_base": 6,
+        "m3_q": 7,
+        "n_target": 9,
+        "omega": 3,
+        "ovf_flag": 0,
+        "passed": true,
+        "prefix_cnt": 39989,
+        "target_depth": 4,
+        "wall_sec": 19.0283,
+        "witnesses": [
+          [
+            0,
+            1,
+            3,
+            7,
+            15,
+            31,
+            63,
+            127,
+            255
+          ]
+        ]
+      },
+      "N569_n10": {
+        "N": 569,
+        "cap_mq": 0,
+        "chunks": 1,
+        "gpu_nodes": 74577027655,
+        "hits": 0,
+        "m3_M_base": 0,
+        "m3_q": 0,
+        "n_target": 10,
+        "omega": 1,
+        "ovf_flag": 0,
+        "passed": true,
+        "prefix_cnt": 13031,
+        "target_depth": 4,
+        "wall_sec": 18.6418,
+        "witnesses": []
+      }
+    },
+    "cubin_sha256": "5b7e944d131bd32a649db33f163b0891e38cbe207e277413b04f15279a76d24e",
+    "kernel_cu_sha256": "7db39090a4bccb69bad189ee5b0a712b14b6ec113c1fe75d6ab2210aa954d9db",
+    "pgen_so_sha256": "1acb6f440fc0c0a87adea2e6d3cf7eb914d9695a7e07140cafc001c2ee69a321",
+    "uploaded": false
+  },
+  "sass_audit": {
+    "IDIV": 0,
+    "LDL": 0,
+    "LOCAL": 0,
+    "QPU": false,
+    "REG": 88,
+    "SHARED": 44344,
+    "STACK": 0,
+    "STL": 0,
+    "UDIV": 0,
+    "all_passed": true,
+    "checks": {
+      "idiv_zero": true,
+      "ldl_zero": true,
+      "shared_lt_48kb": true,
+      "stack_zero": true,
+      "stl_zero": true,
+      "udiv_zero": true
+    },
+    "clay_proof": 0,
+    "cubin_bytes": 319088,
+    "cubin_sha256": "5b7e944d131bd32a649db33f163b0891e38cbe207e277413b04f15279a76d24e",
+    "cuobjdump_resource_usage": "Resource usage:\n Common:\n  GLOBAL:12 CONSTANT[3]:3200 CONSTANT[4]:24\n Function fon11_warp_dfs_kernel_v4_2_2048:\n  REG:88 STACK:0 SHARED:44344 LOCAL:0 CONSTANT[0]:472 TEXTURE:0 SURFACE:0 SAMPLER:0\n Function audit_fonollosa_m3_omega4_sm86_kernel:\n  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0",
+    "header_cuh": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round35-2026-12-06/AK2/AK2.1/fonollosa_wave12_m3_omega4.cuh",
+    "header_cuh_sha256": "cb7a068359e67d7041198f11c11e4b0bfc8a474a8aa5117eefe507c2ad90556b",
+    "kernel_cu": "/home/anthony/projects/qforge-atlas/external/antigravity-lane/round35-2026-12-06/AK2/AK2.1/fon11_warp_dfs_kernel_v4_2_2048.cu",
+    "kernel_cu_sha256": "7db39090a4bccb69bad189ee5b0a712b14b6ec113c1fe75d6ab2210aa954d9db",
+    "uploaded": false
+  },
+  "status_label": "LAUNCH_BEACHHEAD_N_1016_1020_EMPTY_V5_HANDOFF",
+  "total_gpu_nodes": 154692253612397,
+  "total_gpu_wall_s": 17738.186,
+  "trust_scope_note": "LAUNCH_BEACHHEAD_N_1016_1020_EMPTY_V5_HANDOFF: Independently certified 5/5 contiguous N_min(11) moduli [1016..1020] spanning omega in {1, 2, 4} (hits=0, ovf=0, uniform depth=4, 100% CPU spot-parity) plus 4/4 blind pre-flight controls (incl. N=504 n=9, N=1015 n=10, N=1016 n=10, N=2040 n=11 exact pow2). Live RTX 3090 telemetry exposed v4.2's 44,344 B static SMEM occupancy cap (2 warps/SM, ~9.2B nodes/s, ~220W); per authorized Option 5 handoff, full [1021..1300] sweep transfers directly to high-occupancy v5 engine in C36.",
+  "uploaded": false
+}

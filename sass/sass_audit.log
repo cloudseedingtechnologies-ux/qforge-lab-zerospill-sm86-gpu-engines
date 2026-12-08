@@ -1,0 +1,48 @@
+=== fon11_warp_dfs_kernel_v5_2_2048.cubin ===
+ Function fon11_warp_dfs_kernel_v5_2_m3:
+  REG:96 STACK:0 SHARED:32912 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:488 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function fon11_warp_dfs_kernel_v5_2_fast:
+  REG:80 STACK:0 SHARED:23456 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:488 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function audit_fonollosa_m3_omega4_sm86_kernel:
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== relay_bp_s_active_11584_sm86.cubin ===
+ Function relay_bp_s_active_11584_sm86_kernel:
+  REG:46 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:472 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== extract_unsat_clusters_64_v4_11584.cubin ===
+ Function extract_unsat_clusters_64_v4_11584_kernel:
+  REG:59 STACK:0 SHARED:25360 LOCAL:0 CONSTANT[0]:484 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== extract_unsat_clusters_128_v4_11584.cubin ===
+ Function extract_unsat_clusters_128_v4_11584_kernel:
+  REG:29 STACK:0 SHARED:26512 LOCAL:0 CONSTANT[0]:476 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== warp_lsd_osd2_64det_coset_v3.cubin ===
+ Function warp_lsd_osd2_64det_coset_v3_kernel:
+  REG:56 STACK:0 SHARED:36256 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== warp_lsd_osd2_128det_coset_v2.cubin ===
+ Function warp_lsd_osd2_128det_coset_v2_kernel:
+  REG:48 STACK:0 SHARED:39504 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== apply_cluster_corrections_atomic_v2.cubin ===
+ Function apply_cluster_corrections_atomic_128_kernel:
+  REG:20 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function apply_cluster_corrections_atomic_64_kernel:
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== starlight_modmul_perm_sm86.cubin ===
+ Function starlight_modmul_involution_inplace_sm86_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function starlight_modmul_scatter_commit_sm86_kernel:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function starlight_modmul_gather_sm86_kernel:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:388 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
+=== starlight_gn_qpe_step_sm86.cubin ===
+ Function starlight_gn_qpe_collapse_reset_sm86_kernel:
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function starlight_gn_qpe_rz_hadamard_prob1_sm86_kernel:
+  REG:46 STACK:0 SHARED:256 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:408 TEXTURE:0 SURFACE:0 SAMPLER:0
+LDL_STL_IDIV_UDIV_count=0
